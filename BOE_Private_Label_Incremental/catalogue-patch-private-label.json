@@ -1,0 +1,94 @@
+[
+  {
+    "id": "boe-private-label-layla-3417",
+    "designer": "BOE Private Label",
+    "name": "Layla",
+    "reference": "3417",
+    "slug": "layla-3417",
+    "featuredImage": "/images/boe/designers/boe-private-label/layla-3417/boe-private-label-layla-3417-front.webp",
+    "hoverImage": "/images/boe/designers/boe-private-label/layla-3417/boe-private-label-layla-3417-back.webp",
+    "images": [
+      {
+        "role": "front",
+        "src": "/images/boe/designers/boe-private-label/layla-3417/boe-private-label-layla-3417-front.webp",
+        "alt": "BOE Private Label Layla 3417 wedding gown, front view"
+      },
+      {
+        "role": "back",
+        "src": "/images/boe/designers/boe-private-label/layla-3417/boe-private-label-layla-3417-back.webp",
+        "alt": "BOE Private Label Layla 3417 wedding gown, back view"
+      }
+    ],
+    "description": "",
+    "silhouette": null,
+    "neckline": null,
+    "sleeves": null,
+    "fabric": null,
+    "styleTags": [],
+    "availableToTry": true,
+    "dressingRoomEnabled": true
+  },
+  {
+    "id": "boe-private-label-lilley-3378",
+    "designer": "BOE Private Label",
+    "name": "Lilley",
+    "reference": "3378",
+    "slug": "lilley-3378",
+    "featuredImage": "/images/boe/designers/boe-private-label/lilley-3378/boe-private-label-lilley-3378-front.webp",
+    "hoverImage": "/images/boe/designers/boe-private-label/lilley-3378/boe-private-label-lilley-3378-side.webp",
+    "images": [
+      {
+        "role": "front",
+        "src": "/images/boe/designers/boe-private-label/lilley-3378/boe-private-label-lilley-3378-front.webp",
+        "alt": "BOE Private Label Lilley 3378 wedding gown, front view"
+      },
+      {
+        "role": "side",
+        "src": "/images/boe/designers/boe-private-label/lilley-3378/boe-private-label-lilley-3378-side.webp",
+        "alt": "BOE Private Label Lilley 3378 wedding gown, side view"
+      }
+    ],
+    "description": "",
+    "silhouette": null,
+    "neckline": null,
+    "sleeves": null,
+    "fabric": null,
+    "styleTags": [],
+    "availableToTry": true,
+    "dressingRoomEnabled": true
+  },
+  {
+    "id": "boe-private-label-talia-3350",
+    "designer": "BOE Private Label",
+    "name": "Talia",
+    "reference": "3350",
+    "slug": "talia-3350",
+    "featuredImage": "/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-front.webp",
+    "hoverImage": "/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-back.webp",
+    "images": [
+      {
+        "role": "front",
+        "src": "/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-front.webp",
+        "alt": "BOE Private Label Talia 3350 wedding gown, front view"
+      },
+      {
+        "role": "front-alt",
+        "src": "/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-front-alt.webp",
+        "alt": "BOE Private Label Talia 3350 wedding gown, front alt view"
+      },
+      {
+        "role": "back",
+        "src": "/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-back.webp",
+        "alt": "BOE Private Label Talia 3350 wedding gown, back view"
+      }
+    ],
+    "description": "",
+    "silhouette": null,
+    "neckline": null,
+    "sleeves": null,
+    "fabric": null,
+    "styleTags": [],
+    "availableToTry": true,
+    "dressingRoomEnabled": true
+  }
+]

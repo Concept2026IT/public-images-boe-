@@ -1,0 +1,125 @@
+Add three BOE Private Label gowns to the existing BOE Bridal website.
+
+The image files have been uploaded into this project's connected GitHub repository at:
+
+/images/boe/designers/boe-private-label/layla-3417/
+/images/boe/designers/boe-private-label/lilley-3378/
+/images/boe/designers/boe-private-label/talia-3350/
+
+Do not replace or re-import existing Adriana Alier or Shane Moore images.
+Do not create placeholder gowns.
+Do not attempt to fetch images from another Lovable project or external URL.
+Use only the local image paths below.
+
+DESIGNER LABEL
+
+Use the public-facing designer name:
+
+BOE Private Label
+
+Do not call these gowns sample gowns.
+Do not use “Selected for BOE” as the designer name.
+Do not invent exclusivity claims, individual prices, fabric names or availability details.
+
+LAYLA
+
+Designer:
+BOE Private Label
+
+Name:
+Layla
+
+Reference:
+3417
+
+Main card image:
+/images/boe/designers/boe-private-label/layla-3417/boe-private-label-layla-3417-front.webp
+
+Hover/back image:
+/images/boe/designers/boe-private-label/layla-3417/boe-private-label-layla-3417-back.webp
+
+Dedicated page:
+/the-dresses/layla-3417
+
+LILLEY
+
+Designer:
+BOE Private Label
+
+Name:
+Lilley
+
+Reference:
+3378
+
+Main card image:
+/images/boe/designers/boe-private-label/lilley-3378/boe-private-label-lilley-3378-front.webp
+
+Hover/secondary image:
+/images/boe/designers/boe-private-label/lilley-3378/boe-private-label-lilley-3378-side.webp
+
+Dedicated page:
+/the-dresses/lilley-3378
+
+TALIA
+
+Designer:
+BOE Private Label
+
+Name:
+Talia
+
+Reference:
+3350
+
+Main card image:
+/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-front.webp
+
+Additional front image:
+/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-front-alt.webp
+
+Hover/back image:
+/images/boe/designers/boe-private-label/talia-3350/boe-private-label-talia-3350-back.webp
+
+Dedicated page:
+/the-dresses/talia-3350
+
+FUNCTIONAL REQUIREMENTS
+
+- Add these three gowns to The Dresses page.
+- Add these three gowns to the BOE Private Label designer page.
+- Add these three gowns to the Digital Dressing Room.
+- Link each gown card to its dedicated gown detail page.
+- Use the front image as the main catalogue card image.
+- Use the back or side image as the desktop hover image where supplied.
+- Show all supplied images in the dedicated gown gallery.
+- Allow each gown to be saved to the Digital Dressing Room.
+- Add a “Book to Try” action on each page.
+- Preserve original image aspect ratios.
+- Do not crop out the train or major dress detail.
+- Do not regenerate, retouch, recolour or distort the images.
+- Do not invent individual prices, fabric descriptions, detachable features or stock availability.
+- Keep the general price statement: BOE bridal gowns are priced from £1,500 to £3,500.
+- Keep existing Adriana Alier gowns unchanged.
+- Keep existing Shane Moore gowns unchanged.
+- Keep all existing routes and Digital Dressing Room behaviour working.
+
+SEO
+
+Use page titles in this format:
+
+Layla 3417 | BOE Private Label | BOE Bridal Eccleshall
+Lilley 3378 | BOE Private Label | BOE Bridal Eccleshall
+Talia 3350 | BOE Private Label | BOE Bridal Eccleshall
+
+Use the front image as the Open Graph image for each gown page.
+
+FINAL CHECK
+
+Verify:
+- /the-dresses/layla-3417 loads directly and survives refresh.
+- /the-dresses/lilley-3378 loads directly and survives refresh.
+- /the-dresses/talia-3350 loads directly and survives refresh.
+- All three gowns appear under BOE Private Label.
+- All three can be saved to the Digital Dressing Room.
+- No old placeholder BOE Private Label records reappear.
